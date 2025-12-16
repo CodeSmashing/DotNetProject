@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36705.20 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GardenPlanner_MAUI", "GardenPlanner_MAUI\GardenPlanner_MAUI.csproj", "{A6E22764-06CF-481F-8BE1-808F027BD653}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SubModules", "SubModules", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Models", "external\ModelsModule\Models\Models.csproj", "{28E911D9-6971-5F68-39CB-F001F1595D48}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -16,9 +20,16 @@ Global
 		{A6E22764-06CF-481F-8BE1-808F027BD653}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
 		{A6E22764-06CF-481F-8BE1-808F027BD653}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A6E22764-06CF-481F-8BE1-808F027BD653}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28E911D9-6971-5F68-39CB-F001F1595D48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28E911D9-6971-5F68-39CB-F001F1595D48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28E911D9-6971-5F68-39CB-F001F1595D48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28E911D9-6971-5F68-39CB-F001F1595D48}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{28E911D9-6971-5F68-39CB-F001F1595D48} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {640A2043-B0F3-4EC7-9B5F-CFAC979B466B}
